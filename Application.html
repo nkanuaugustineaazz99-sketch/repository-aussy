@@ -1,0 +1,122 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Color Changer</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+
+        #color-box {
+            width: 300px;
+            height: 200px;
+            background-color: blue;
+            margin: 0 auto 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        #change-color-btn {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+
+        #change-color-btn:hover {
+            background-color: #333;
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <h1>Color Changer</h1>
+
+        <div id="color-box"></div>
+
+        <button id="change-color-btn">
+            Change Color
+        </button>
+
+    </div>
+
+
+    <script>
+
+        // Wait until the HTML document has loaded
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // Select the color box
+            const colorBox = document.getElementById("color-box");
+
+            // Select the button
+            const changeColorBtn =
+                document.getElementById("change-color-btn");
+
+
+            // Function to generate a random color
+            function getRandomColor() {
+
+                const letters = "0123456789ABCDEF";
+
+                let color = "#";
+
+                for (let i = 0; i < 6; i++) {
+
+                    color += letters[
+                        Math.floor(Math.random() * 16)
+                    ];
+
+                }
+
+                return color;
+            }
+
+
+            // Add click event to the button
+            changeColorBtn.addEventListener("click", function () {
+
+                // Generate a random color
+                const randomColor = getRandomColor();
+
+                // Change the box background color
+                colorBox.style.backgroundColor = randomColor;
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
+```
+
