@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.3rd mini zone architecture.com></title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!---Downloaded boostrap cdn-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    
+    <!-- NAVIGATION -->
+    <header>
+        <nav id="navbar" class="navbar navbar-expand-lg fixed-top navbar-dark custom-nav">
+            <div class="container-fluid mw-800 ">
+
+                <!-- LOGO -->
+                <a href="#" class="navbar-brand d-flex align-items-center">
+                    <i class="bi bi-house fs-3 fw-bold"></i>
+                    <span class=" fw-bold ms-2" style="font-size: 20px; color: whitesmoke;">3rd Mind
+                        Zone <span style="color: rgb(240, 196, 140);" class="fw-bold">| Architect</span>
+                </a>
+
+                <!-- HAMBURGER BUTTON -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navHead"
+                    aria-controls="navHead" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <!-- NAVIGATION LINKS -->
+                <div id="navHead" class="collapse navbar-collapse ailgn-items-center">
+                    <ul id="book" class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a href="Archtect.html" target="_self"
+                                class="btn btn-outline-light  rounded-pill fw-bold  px-4">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" target="_self"
+                                class="btn btn-outline-light rounded-pill fw-bold  px-4">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" target="_self" class="btn btn-outline-light rounded-pill fw-bold  px-4">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="project.html" target="_self"
+                                class="btn btn-outline-warning fw-bold rounded-pill px-4">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="http://Wa.me/2348023676188" class="btn btn-success fw-bold fs-
+                            ">Chat me on whatsapp</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- IMAGE SECTION -->
+    <section class="image-container" style="position: relative;" id="imageContainer">
+        <img src="images/Architecture 1/Banana Island 2026/Image6.png" class="img-fluid w-100 hero-image"
+            alt="Modern Architecture">
+        <div class="image-text mt-2  text-white text-center position-absolute translate-left top-50 start-50"
+            style="transform: translate(-50%, -50%); display: block; margin-left: -10%;">
+            <h2 style="font-size: 4rem; display: inline-block;" class="lead  ">PROJECT <span style="display: block;"> GALLERY </span></h2>
+            
+        </div>
+    </section>
+
+
+    <!-- IMAGE SECTION -->
+    <section class="image-container" style="position: relative;" id="imageContainer">
+        <img src="images/Architecture 1/Banana Island 2026/Image6.png" class="img-fluid w-100 hero-image"
+            alt="Modern Architecture">
+        <div class="image-text mt-2  text-white text-center position-absolute translate-left top-50 start-50"
+            style="transform: translate(-50%, -50%); display: block; margin-left: -10%;">
+            <h2 style="font-size: 4rem; display: inline-block;" class="lead  ">PROJECT <span style="display: block;"> GALLERY </span></h2>
+            
+        </div>
+    </section>
+
+    
+    <!-- ARCHITECT PROJECT -->
+
+    <div class="container py-5">
+        <h2 style="align-items: end;
+          margin-bottom: 10px;
+          font-size: 3rem;
+
+        " class=" Lead"> 
+            Our Architectural Projects
+        </h2>
+
+        <div class="row g-4" id="projectGallery"></div>
+
+    </div>
+
+
+    <script>
+
+        // Store your local image paths here
+        let projects = [
+            {
+                name: "Modern House",
+                description: "A beautiful modern residential building.",
+                image: "images/Architecture 1/Banana island 2026/Image1.png"
+            },
+
+            {
+                name: "Luxury Villa",
+                description: "A luxury architectural design.",
+                image: "images/Architecture 1/Banana island 2026/Image2.png"
+            },
+
+            {
+                name: "Modern Building",
+                description: "A contemporary building design.",
+                image: "images/Architecture 1/Banana island 2026/Image3.png"
+            },
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Banana island 2026/Image4.png"
+            }
+
+            ,
+
+            {
+                name: "Commercial Architecture",
+                description: "A professional commercial building.",
+                image: "images/Architecture 1/Banana island 2026/Image5.png"
+            }
+
+            ,
+
+            {
+                name: "Modern Architecture",
+                description: "A professional modern building.",
+                image: "images/Architecture 1/Banana island 2026/Image6.png"
+            }
+
+            ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Banana island 2026/Image7.png"
+            }
+
+            ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Banana island 2026/Image8.png"
+            }
+
+            ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Banana island 2026/Image9.png"
+            }
+
+            ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Banana island 2026/Image10.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Bida/Image1.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Bida/Image2.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Bida/Image3.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Bida/Image4.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Bida/Image5.png"
+            }
+
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Bida/Image6.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image1.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image2.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image3.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image4.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image5.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image6.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image7.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image8.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image9.png"
+            }
+
+              ,
+
+            {
+                name: "Residential Architecture",
+                description: "A professional residential building.",
+                image: "images/Architecture 1/Hughes Avenue/Image10.png"
+            }
+        ];
+
+        let gallery = document.getElementById("projectGallery");
+
+        projects.forEach(function (project) {
+
+            gallery.innerHTML += `
+                <div class="col-md-4 col-sm-6">
+
+                    <div class="card rounded-4 shadow border-0 h-100">
+
+                        <img src="${project.image}" alt="${project.name}">
+
+                        <div class="card-body">
+
+                            <h5 class="fw-bold">
+                                ${project.name}
+                            </h5>
+
+                            <p class="text-muted">
+                                ${project.description}
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            `;
+
+        });
+
+    </script>
+
+</body>
+
+</html>
